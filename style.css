@@ -1,0 +1,35 @@
+:root{--bg:#f3f4f6;--card:#fff;--ink:#151b23;--muted:#6b7684;--line:#e5e8ee;--accent:#16587f;--accent2:#0e405c;--soft:#f2f5f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:15px;line-height:1.65}
+a{color:var(--accent2)}
+.page{max-width:720px;margin:0 auto;padding:10px 12px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:6px 2px 12px}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.98rem;color:var(--accent2);text-decoration:none}
+.brand img{display:block;border-radius:7px}
+.top nav{font-size:.82rem}
+.top nav a{color:var(--muted);text-decoration:none}
+.hero{margin-bottom:12px}
+.hero h1{font-size:1.25rem;margin:0 0 4px;line-height:1.4}
+.hero p{margin:0;color:var(--muted);font-size:.88rem}
+.group{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.group > h2{font-size:.9rem;margin:0;padding:11px 14px;background:#fbfdff;border-bottom:1px solid var(--line);color:var(--accent2);display:flex;align-items:center;gap:7px}
+.group > h2 .n{background:var(--soft);color:var(--muted);border-radius:99px;padding:0 7px;font-size:.72rem;font-weight:700}
+.item{display:flex;gap:10px;align-items:flex-start;padding:11px 14px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.item:last-child{border-bottom:0}
+.item:hover{background:#fafbfd}
+.item .txt{flex:1;min-width:0}
+.item .name{font-weight:700;font-size:.88rem;color:var(--ink);display:block}
+.item .desc{color:var(--muted);font-size:.79rem;display:block;margin-top:1px}
+.item .go{color:var(--accent);font-size:.75rem;white-space:nowrap;align-self:center;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--soft)}
+.foot{color:var(--muted);font-size:.78rem;text-align:center;padding:8px 4px 0;line-height:1.9}
+.foot a{color:var(--muted)}
+.note{background:#fff7e6;border:1px solid #f0d9a8;color:#7a5310;border-radius:10px;padding:9px 12px;font-size:.8rem;margin:0 0 12px}
+@media(min-width:700px){
+  body{font-size:16px}
+  .page{padding:16px 14px 50px}
+  .hero h1{font-size:1.45rem}
+  .item{padding:13px 16px}
+  .item .name{font-size:.94rem}
+  .item .desc{font-size:.83rem}
+}
